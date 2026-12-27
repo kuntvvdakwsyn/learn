@@ -4,10 +4,6 @@
 ---
 Volumul se noteaza cu V.
 
-## Formula
-$$V = L(lungime) \cdot l(latime) \cdot h(inaltime)$$
-
----
 SI[V] = m³
 
 ## Alte unitati de masura
