@@ -5,4 +5,6 @@
 Atracția dintre un magnet și un cui de fier, funcționarea busolei.
 
 ## Alte teme
+- [[Magnetizare]]
+- [[Cimp magnetic]]
 - [[Magnet]]
