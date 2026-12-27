@@ -9,6 +9,8 @@
 
 ## Polii magnetici
 **Polii magnetici** – regiunile magnetului în care acțiunea magnetică este cea mai puternică. Se numesc polul nord (N) și polul sud (S).
-
+## Interacțiunea polilor
+> - Poli diferiți (N–S) se atrag.
+> - Poli la fel (N–N, S–S) se resping.
 ## Regiune neutră
 Regiunea neutră – regiunea unui magnet în care acțiunea magnetică este foarte slabă sau practic nulă.

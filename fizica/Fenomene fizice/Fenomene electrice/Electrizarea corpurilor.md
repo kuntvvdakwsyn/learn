@@ -1,5 +1,5 @@
 ## Definiție
-**Electrizarea** — procesul prin care un corp dobândește sarcină electrică.
+**Electrizarea** — procesul prin care un corp dobândește sarcină electrică prin transferul electronilor (primește sau cedează electroni).
 
 ## Ce se întâmplă la electrizare?
 - Electronii pot trece de la un corp la altul.

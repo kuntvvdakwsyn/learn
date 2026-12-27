@@ -4,11 +4,9 @@
 ## Exemple
 Topirea gheții, fierberea apei, răcirea unui obiect.
 
-## Divizibilitatea
-**Divizibilitatea** - proprietatea corpurilor de a putea fi împărțite în părți tot mai mici, păstrându-și natura.
-## Difuziune
-**Difuziunea** - pătrunderea moleculelor unei substanțe în spațiile dintre moleculele alteia, datorită mișcării lor haotice.
 ## Fenomene asociate
+- [[Divizibilitatea]]
+- [[Difuziune]]
 - [[Dilatarea și contracția termică]]
 ## Mărimi fizice
 - [[Temperatura]]
