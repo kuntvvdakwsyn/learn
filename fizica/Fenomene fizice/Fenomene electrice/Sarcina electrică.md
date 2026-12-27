@@ -1,7 +1,7 @@
 ## Teme necesare:
 - [[Atomul]]
 ## Definitie
-**Sarcina electrică** - mărimea fizică prin care este caracterizat gradul de electrizare al unui corp
+**Sarcina electrică** - mărime fizică ce arată cât de puternic participă un corp la interacțiunile electrice.
 
 ---
 Sarcina electrică se noteaza cu q.

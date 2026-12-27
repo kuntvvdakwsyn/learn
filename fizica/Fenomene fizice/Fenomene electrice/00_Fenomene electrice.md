@@ -5,6 +5,6 @@
 Electrizarea unui balon, fulgerul, trecerea curentului electric printr-un conductor.
 
 
-## Mărimi fizice
+## Legaturi
 - [[Electrizarea corpurilor]]
 - [[Sarcina electrică]]

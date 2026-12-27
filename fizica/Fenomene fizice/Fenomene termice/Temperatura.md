@@ -1,5 +1,5 @@
 ## Definitie
-Temperatura este o mărime fizică ce caracterizează gradul de încălzire al corpului.
+**Temperatura** - mărime fizică ce arată starea termică a unui corp; e legată de cât de intens se mișcă particulele lui.
 
 ---
 Temperatura masurata in Celsius(°C) se noteaza cu **t**, iar cea temperatura masurata in Kelvin(K) se noteaza cu **T**.

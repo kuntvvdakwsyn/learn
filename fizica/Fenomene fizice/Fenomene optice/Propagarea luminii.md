@@ -1,7 +1,7 @@
 
 ## Propagarea luminii
 
-**Propagarea luminii** – procesul prin care lumina trece prin toate punctele dintre sursă și receptor.
+**Propagarea luminii** – răspândirea luminii de la sursă prin spațiu sau printr-un mediu transparent.
 
 ## Fasciculul luminos
 
